@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Українська мова: олімпіада 3 клас</title>
+<meta name="claude:search" content="Інтерактивний тест для підготовки до олімпіади з української мови для 3 класу: чотири варіанти по 24 завдання (звуки й букви, наголос, правопис, будова слова, частини мови, речення, фразеологізми, прислів’я), випадкова олімпіада з таймером на 60 хвилин і тренування з поясненням після кожної відповіді. Бланк відповідей із кружечками, бали 3–4–5, підсумок і розбір помилок.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning for a 3rd-grader: friendly, bright, tidy
+   IDEA the Kangaroo contest booklet page plus its bubble answer sheet
+   PICTURE the problem card with drawn figures; answer sheet beside it; a kangaroo on the sky band hops on every answer
+   COLOUR sky-blue band to the edges, white ground, sun yellow, kangaroo rust; night = the same sky after dark
+   TYPE Rubik display + Nunito text
+   LAYOUT laptop: card 1fr + sheet 290px; phone: chip sheet on top, then card */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1733);--ink:light-dark(#16213b,#eaf0ff);--mute:light-dark(#55607a,#a7b3d2);--sky:light-dark(#1d5bd8,#1c3f98);--sky2:light-dark(#3a7af0,#2753bd);--sun:#ffc233;--roo:#e8692c;--earth:#c4531f;--card:light-dark(#f1f5ff,#16234a);--line:light-dark(#cfd9f2,#2b3d6e);--ok:light-dark(#168a49,#4fd68b);--bad:light-dark(#c93636,#ff7d7d);--okbg:light-dark(#e2f6e9,#123526);--badbg:light-dark(#fde8e8,#3d1b23);--acc:light-dark(#1d5bd8,#8fb4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Nunito,system-ui,sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+a{color:var(--acc)}
+.band{padding-block:clamp(20px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="roo" viewBox="0 0 120 110">
+<path d="M46 88 Q22 94 6 106" stroke="#b8481a" stroke-width="10" stroke-linecap="round" fill="none"/>
+<ellipse cx="79" cy="12" rx="3.6" ry="9" fill="#b8481a" transform="rotate(-2 79 12)"/>
+<ellipse cx="58" cy="62" rx="20" ry="30" fill="#e8692c" transform="rotate(22 58 62)"/>
+<ellipse cx="66" cy="64" rx="8" ry="18" fill="#f6a66f" transform="rotate(22 66 64)"/>
+<ellipse cx="50" cy="85" rx="22" ry="15" fill="#d95d24"/>
+<path d="M42 94 L88 100 Q96 104 90 108 L40 107 Z" fill="#c4531f"/>
+<ellipse cx="74" cy="37" rx="9" ry="14" fill="#e8692c" transform="rotate(35 74 37)"/>
+<ellipse cx="85" cy="24" rx="13" ry="9" fill="#e8692c" transform="rotate(12 85 24)"/>
+<ellipse cx="74" cy="12" rx="3.8" ry="9.5" fill="#e8692c" transform="rotate(-22 74 12)"/>
+<path d="M71 54 Q82 58 85 67" stroke="#c4531f" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="87" cy="21" r="1.8" fill="#1d1d1d"/><circle cx="97.5" cy="26.5" r="2.6" fill="#1d1d1d"/>
+</symbol>
+<symbol id="pz" viewBox="0 0 150 150"><circle cx="75" cy="75" r="66" fill="#fff6df" stroke="#1e9be0" stroke-width="5"/><use href="#roo" x="40" y="20" width="110" height="101"/></symbol>
+</defs></svg>
+
+<style>
+.sky{background:linear-gradient(180deg,var(--sky),var(--sky2));color:#fff;padding-bottom:0}
+.hwrap{max-width:1180px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:end;gap:16px}
+.htext{padding-bottom:clamp(18px,3vw,34px)}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700;text-wrap:balance}
+.sub{margin:8px 0 0;font-size:18px;opacity:.93}
+.scene{display:block;width:100%;height:auto}
+#rooh{transform-box:fill-box;transform-origin:50% 100%}
+#rooh.hop{animation:hop .55s ease-out}
+@keyframes hop{0%{transform:translateY(0)}40%{transform:translateY(-22px) rotate(-5deg)}100%{transform:translateY(0)}}
+.ground{height:12px;background:var(--earth)}
+.hud{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:14px}
+.hud[hidden]{display:none}
+.hchip{background:rgba(255,255,255,.17);border-radius:999px;padding:6px 14px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hchip.warn{background:var(--sun);color:#1b1b1b}
+.hbtn{background:#fff;color:#1d5bd8;border:0;border-radius:999px;padding:8px 18px;font-weight:800;min-height:42px}
+@media(max-width:600px){.hwrap{grid-template-columns:minmax(0,1fr) 110px}.sub{font-size:16px}.inq .hwrap{grid-template-columns:minmax(0,1fr) 64px}.inq h1{font-size:22px}.inq .sub{display:none}.inq .htext{padding-bottom:14px}.inq .hud{margin-top:10px;gap:6px}.inq .hchip{font-size:14px;padding:4px 10px}.inq .hbtn{font-size:14px;min-height:36px;padding:6px 14px}.inq.sky{padding-top:16px}}
+</style>
+<header class="sky band">
+  <div class="hwrap">
+    <div class="htext">
+      <h1>Українська мова: тренуємося до олімпіади</h1>
+      <p class="sub">3 клас · 4 варіанти по 24 завдання · пояснення й головна ідея до кожного завдання</p>
+      <div class="hud" id="hud" hidden></div>
+    </div>
+    <svg class="scene" viewBox="0 0 280 150" aria-hidden="true">
+      <circle cx="222" cy="44" r="28" fill="#ffc233"/>
+      <circle cx="222" cy="44" r="38" fill="#ffc233" opacity=".18"/>
+      <ellipse cx="150" cy="149" rx="150" ry="16" fill="#ffffff" opacity=".12"/>
+      <ellipse cx="126" cy="149" rx="40" ry="4" fill="#0b1a3d" opacity=".28"/>
+      <g id="rooh"><g transform="translate(70 52)"><path d="M0 70 L0 8 Q32 -4 66 10 Q100 -4 132 8 L132 70 Q100 58 66 72 Q32 58 0 70 Z" fill="#ffffff" stroke="#16213b" stroke-width="3" stroke-linejoin="round"/><path d="M66 10 V72" stroke="#16213b" stroke-width="2.4"/><path d="M-6 74 Q32 62 66 78 Q100 62 138 74" fill="none" stroke="#ffc233" stroke-width="5" stroke-linecap="round"/><text x="33" y="50" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="700" font-size="30" fill="#1f5fd6">Аа</text><text x="99" y="50" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="700" font-size="30" fill="#e0a800">Її</text></g></g>
+    </svg>
+  </div>
+</header>
+<div class="ground"></div>
+
+<style>
+.start{max-width:1180px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:20px}
+.grade,.resume{grid-column:1/-1}
+.grade{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.glab{font:600 21px Rubik,sans-serif}
+.seg{display:inline-flex;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:4px;gap:4px}
+.seg button{border:0;background:none;border-radius:12px;padding:8px 20px;font:600 19px Rubik,sans-serif;min-height:46px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--sky);color:#fff}
+.gnote{color:var(--mute);font-weight:700}
+.idea{margin-top:12px;padding:10px 14px;border-radius:12px;background:light-dark(#fff4cf,#3a3011);border:1.5px solid light-dark(#f0cf6a,#7a6420);font-size:17px;line-height:1.45}
+.why .idea{background:light-dark(#fffaf0,#2c2710)}
+.idea .il,.idea2 .il{display:block;font:600 15px Rubik,sans-serif;color:var(--earth);margin-bottom:2px}
+.idea2 .il{display:inline}
+.figbox.sm{max-width:340px}
+.resume{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--sun) 28%,var(--bg));border-radius:18px;padding:14px 18px;font-weight:700}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.mode{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.mode.real{border-color:var(--sun);background:color-mix(in srgb,var(--sun) 13%,var(--bg))}
+.mode h2{font-size:26px}
+.mode p{margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:3px 11px;font-size:14px;font-weight:800;white-space:nowrap}
+.go{margin-top:auto;background:var(--sky);color:#fff;border:2px solid var(--sky);border-radius:14px;padding:13px 18px;font-weight:800;font-size:18px;min-height:52px}
+.go.alt{background:var(--roo);border-color:var(--roo)}
+.go.out{background:var(--bg);color:var(--acc);border-color:var(--acc)}
+.go.sm{margin:0;font-size:16px;min-height:44px}
+.best{font-weight:800;font-size:15px;color:var(--mute)}
+.rules{border-left:4px solid var(--sun);padding:4px 0 4px 18px}
+.rules h3{font-size:21px;margin-bottom:6px}
+.rules ul{margin:0;padding-left:20px}
+.rules li{margin:3px 0}
+.rules p{margin:10px 0 0}
+@media(max-width:900px){.start{grid-template-columns:minmax(0,1fr)}}
+.quiz{max-width:1180px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px;align-items:start}
+.card{border:2px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,32px);box-shadow:0 6px 0 var(--line);background:var(--bg)}
+.qhead{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:14px}
+.qnum{font-family:Rubik,sans-serif;font-weight:700;font-size:22px}
+.pts{border-radius:999px;padding:3px 12px;font-weight:800;font-size:14px;color:#1b1b1b;white-space:nowrap}
+.p3{background:#ffd76a}.p4{background:#ffb37a}.p5{background:#ff907d}
+.src{font-size:14px;color:var(--mute);margin-left:auto}
+.qtext{font-size:clamp(18px,2.1vw,20px);line-height:1.55;margin:0 0 14px;max-width:62ch}
+.sy{font-size:1.15em}.st{color:#e0a100}.ci{color:var(--roo)}
+.figbox{margin:4px 0 18px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.fs{width:100%;max-width:360px;height:auto}
+.fs.sq{max-width:230px}.fs.sm{max-width:200px}.fs.wd{max-width:520px}
+.ft{font:700 15px Nunito,sans-serif;fill:var(--ink)}
+.opts{display:grid;gap:10px}
+.opts.row{grid-template-columns:repeat(5,minmax(0,1fr))}
+.opts.gfx{grid-template-columns:repeat(5,minmax(0,1fr))}
+.opt{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 14px;border:2px solid var(--line);border-radius:16px;background:var(--card);text-align:left;font-size:18px;font-weight:700;transition:border-color .15s}
+.opts.row .opt,.opts.gfx .opt{flex-direction:column;gap:6px;padding:10px 4px;justify-content:center;text-align:center}
+.gx{display:block;width:100%;max-width:110px;height:auto}
+.bub{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--acc);display:grid;place-items:center;font:600 16px Rubik,sans-serif;color:var(--acc)}
+.opt:hover:not([disabled]){border-color:var(--acc)}
+.opt.sel{border-color:var(--acc);background:color-mix(in srgb,var(--sky) 14%,var(--bg))}
+.opt.sel .bub{background:var(--sky);border-color:var(--sky);color:#fff}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.ok .bub{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.bad .bub{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt[disabled]{cursor:default}
+.why{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--okbg)}
+.why.no{background:var(--badbg)}
+.why b{display:block;font:600 18px Rubik,sans-serif;margin-bottom:4px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.nav .sp{flex:1}
+.btn{min-height:46px;padding:10px 16px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:800}
+.btn.pri{background:var(--sky);border-color:var(--sky);color:#fff}
+.btn.end{background:var(--roo);border-color:var(--roo);color:#fff}
+.btn[disabled]{opacity:.45;cursor:default}
+.sheet{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px}
+.sheet h3{font-size:18px;margin:0 0 4px}
+.slab{font-size:13px;font-weight:800;color:var(--mute);margin:10px 0 2px}
+.srow{display:flex;align-items:center;gap:8px;width:100%;border:0;background:none;padding:3px 6px;border-radius:8px;min-height:30px}
+.srow.cur{background:color-mix(in srgb,var(--sun) 40%,transparent)}
+.sn{width:22px;text-align:right;font-weight:800;font-size:14px;font-variant-numeric:tabular-nums}
+.bubs{display:flex;gap:5px}
+.bubs i{width:21px;height:21px;border-radius:50%;border:1.5px solid var(--mute);font:normal 600 11px Rubik,sans-serif;display:grid;place-items:center;color:var(--mute)}
+.bubs i.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bubs i.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.bubs i.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+@media(max-width:760px){.quiz{grid-template-columns:minmax(0,1fr);gap:14px}.sheet{position:static;max-height:none;order:-1;padding:10px}.sheet h3,.slab{display:none}.sbody{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}.srow{justify-content:center;border:1.5px solid var(--line);background:var(--bg);padding:6px 0;min-height:38px}.srow .sn{width:auto;text-align:center}.bubs{display:none}.srow.ans{background:var(--sky);border-color:var(--sky);color:#fff}.srow.rok{background:var(--ok);border-color:var(--ok);color:#fff}.srow.rbad{background:var(--bad);border-color:var(--bad);color:#fff}.srow.cur{outline:3px solid var(--sun);outline-offset:1px}.opts.row{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.opts.row .opt{font-size:17px;min-height:68px}.opts.gfx{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.eq{display:flex;align-items:center;gap:10px;font:700 26px Rubik,sans-serif}
+.bx{width:46px;height:46px;border:3px solid var(--ink);border-radius:8px;display:inline-block}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.chip{width:42px;height:42px;border-radius:50%;background:var(--sun);color:#1b1b1b;display:grid;place-items:center;font:700 20px Rubik,sans-serif}
+.stamp{display:flex;align-items:flex-end;gap:4px}
+.dg{width:38px;height:48px;border:3px solid #7b3fb3;border-radius:6px;color:#7b3fb3;display:grid;place-items:center;font:700 28px Rubik,sans-serif;background:color-mix(in srgb,#7b3fb3 8%,var(--bg))}
+.dot{font:700 28px Rubik,sans-serif;color:#7b3fb3}
+@media(max-width:600px){.dg{width:28px;height:38px;font-size:21px;border-width:2px}.dot{font-size:21px}.stamp{gap:3px}.bx{width:38px;height:38px}.eq{gap:7px;font-size:22px}}
+.cells{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.cell{width:40px;height:52px;border:2px solid var(--line);border-radius:8px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:4px 0 2px;position:relative}
+.cell i{font:normal 700 18px Rubik,sans-serif;color:var(--mute)}
+.cell small{font-size:13px;font-weight:800;color:var(--mute)}
+.tok{width:16px;height:16px;border-radius:50%;display:block}
+.tok.a{background:var(--roo)}.tok.b{background:var(--sky);margin-top:-6px}
+.legend{font-size:15px;color:var(--mute);text-align:center}
+.kids{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;justify-content:center}
+.kid{display:flex;flex-direction:column;align-items:center;gap:4px}
+.jk{width:34px;height:30px;border-radius:8px 8px 4px 4px;display:block;border:2px solid rgba(0,0,0,.15)}
+.jk.y{background:#ffd23f}.jk.g{background:#3bb36b}
+.bp{width:20px;height:20px;border-radius:6px;display:block;border:2px solid rgba(0,0,0,.25)}
+.bp.r{background:#e2403a}.bp.w{background:#fff}.bp.b{background:#2f6fe0}
+.kid small{font-weight:800;color:var(--mute);font-size:13px}
+.more{font-weight:800;color:var(--mute);padding-bottom:22px}
+.g4{display:grid;grid-template-columns:repeat(4,46px);border:3px solid var(--ink);background:var(--bg)}
+.g4 span{height:46px;display:grid;place-items:center;border:1px solid var(--ink);font:700 21px Rubik,sans-serif;color:var(--acc)}
+.g4 .q{color:#d23b2a}
+.toys{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.toy{border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-weight:800;background:var(--card);text-align:center}
+.toy b{display:block;font:700 19px Rubik,sans-serif;color:var(--acc)}
+.scales{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.scales svg{width:200px;max-width:100%;height:auto}
+.res{max-width:1180px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:24px}
+.big{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:24px}
+.num{font:700 clamp(64px,10vw,100px)/1 Rubik,sans-serif;color:var(--acc)}
+.num small{font-size:.4em;color:var(--mute)}
+.big .lbl{font-weight:800;font-size:19px}
+.calc,.cnt{margin:10px 0 0;color:var(--mute)}
+.msg{font:600 22px/1.25 Rubik,sans-serif;margin:0 0 6px}
+.br{display:grid;grid-template-columns:5.2em minmax(0,1fr) 4.6em;gap:12px;align-items:center;margin:12px 0;font-weight:800}
+.br .v{text-align:right}
+.track{height:20px;border-radius:10px;background:var(--card);overflow:hidden;border:1.5px solid var(--line)}
+.fill{display:block;height:100%;background:var(--sky)}
+.br .v{white-space:nowrap;font-variant-numeric:tabular-nums}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.rhead{max-width:1180px;margin:34px auto 10px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.rhead h2{font-size:28px}
+.flt{display:flex;align-items:center;gap:8px;font-weight:700;min-height:44px}
+.flt input{width:22px;height:22px}
+.rlist{max-width:1180px;margin-inline:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rlist.only .ritem.ok{display:none}
+.ritem{border:2px solid var(--line);border-left-width:8px;border-radius:14px;padding:14px 16px}
+.ritem.ok{border-left-color:var(--ok)}.ritem.bad{border-left-color:var(--bad)}.ritem.skip{border-left-color:var(--mute)}
+.rh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:800}
+.ritem p{margin:6px 0}
+.al{font-size:15px}
+.exp{font-size:16px;color:var(--mute)}
+@media(max-width:760px){.res,.rlist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="band" id="app" aria-live="polite"></main>
+
+<style>
+.foot{padding:0 max(5vw,16px,env(safe-area-inset-right,0px)) 40px max(5vw,16px,env(safe-area-inset-left,0px));font-size:15px;color:var(--mute)}
+.fwrap{max-width:1180px;margin-inline:auto;border-top:2px solid var(--line);padding-top:6px}
+.foot p{margin:14px 0 0;max-width:80ch}
+.foot .links{display:flex;flex-wrap:wrap;gap:6px 14px}
+.dlg{position:fixed;inset:0;background:rgba(8,14,30,.55);display:grid;place-items:center;padding:16px;z-index:10}
+.dlg[hidden]{display:none}
+.dbox{background:var(--bg);border-radius:18px;padding:22px;max-width:430px;width:100%;border:2px solid var(--line)}
+.dbox p{margin:0 0 16px;font-size:18px;font-weight:700}
+.dbox .acts{margin-top:0}
+.mode.real{grid-column:1/-1}
+.vlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:auto}
+.vrow{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px}
+.vinfo{display:flex;flex-direction:column;gap:1px;min-width:0}
+.vinfo b{font:700 18px Rubik,sans-serif}
+.vinfo small{color:var(--mute);font-weight:700;font-size:14px}
+.vinfo .best{margin:2px 0 0;font-size:13px}
+.vrow .go.sm{min-height:42px;padding:8px 16px;flex:none}
+.tb{border-collapse:collapse;font:600 16px Nunito,sans-serif;color:var(--ink)}
+.tb th,.tb td{border:1.5px solid var(--line);padding:5px 14px;text-align:center}
+.tb th{font-weight:800;background:color-mix(in srgb,var(--sky) 14%,var(--bg))}
+</style>
+<footer class="foot"><div class="fwrap">
+  <p>Завдання складено для тренування до олімпіади з української мови за програмою 3 класу: звуки і букви, склад і наголос, апостроф, м’який знак, ненаголошені е та и, велика буква, будова слова, частини мови, рід і число іменників, час дієслова, синоніми й антоніми, пряме й переносне значення, фразеологізми, прислів’я, речення і текст. Це не офіційні олімпіадні завдання, а тренувальні варіанти схожого рівня.</p>
+  <p>Чотири варіанти мають однакову будову: завдання 1–8 легші, 9–16 — середні, 17–24 — найскладніші. Режим «Порядок відповідей: щоразу перемішувати» переставляє варіанти відповідей, щоб дитина шукала правильну, а не запам’ятовувала букву.</p>
+  <p>Бали: 3, 4 або 5 за правильну відповідь, за помилку бали не знімаються. Найбільше можна набрати 96. Після відповіді в тренуванні видно пояснення і головну ідею — правило, яке варто запам’ятати.</p>
+</div></footer>
+<div class="dlg" id="dlg" hidden><div class="dbox" role="dialog" aria-modal="true"><p id="dmsg"></p><div class="acts"><button class="btn pri" id="dyes"></button><button class="btn" id="dno">Повернутися</button></div></div></div>
+
+<script>
+{
+const P=[{"id": "a1", "p": 3, "v": 1, "n": 1, "t": "Яке слово починається з букви, що стоїть в абетці між буквами Г і Д?", "o": ["борщ", "вишня", "єнот", "екран", "ґудзик"], "a": 4, "w": "Початок абетки: А, Б, В, Г, Ґ, Д… Між Г і Д стоїть Ґ, з неї починається слово «ґудзик».", "k": "Повтори абетку по порядку, особливо місця, де стоять Ґ, Є, І, Ї, Й, Ь."}, {"id": "a2", "p": 3, "v": 1, "n": 2, "t": "На скільки складів поділяється слово «кукурудза»?", "o": ["2", "3", "4", "5", "6"], "a": 2, "w": "Складів стільки, скільки голосних звуків: у, у, у, а — чотири: ку-ку-ру-дза.", "k": "Скільки в слові голосних звуків, стільки й складів."}, {"id": "a3", "p": 3, "v": 1, "n": 3, "t": "У якому слові наголос падає на <b>перший</b> склад?", "o": ["читання", "кропива", "випадок", "фартух", "листопад"], "a": 2, "w": "Правильно: ви́падок, кропива́, фарту́х, листопа́д, чита́ння. Наголос на першому складі лише в слові «ви́падок».", "k": "Наголос у деяких словах треба просто запам’ятати: ви́падок, кропива́, фарту́х, чита́ння."}, {"id": "a4", "p": 3, "v": 1, "n": 4, "t": "У якому слові звуків більше, ніж букв?", "o": ["сонце", "кит", "день", "яблуко", "дзвін"], "a": 3, "w": "Я на початку слова — два звуки [йа], тож у слові «яблуко» 6 букв, а звуків 7. У слові «сонце» звуків і букв порівну, у «день» ь звука не має, у «дзвін» дз — один звук, у «кит» порівну.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "a5", "p": 3, "v": 1, "n": 5, "t": "У якому слові на місці пропуску треба поставити апостроф?", "o": ["м_ята", "св_ято", "цв_ях", "тьм_яний", "бур_як"], "a": 0, "w": "М’ята — після м перед я, звуки вимовляємо окремо. Свято, цвях, тьмяний — перед губним є інший приголосний кореня, апостроф не пишемо. Буряк — після м’якого р апостроф не пишемо.", "k": "Апостроф пишемо після б, п, в, м, ф і р (у кінці складу) перед я, ю, є, ї, коли вони вимовляються як [йа], [йу], [йе], [йі]. Не пишемо, якщо перед б, п, в, м, ф стоїть приголосний кореня (крім р): свято, цвях."}, {"id": "a6", "p": 3, "v": 1, "n": 6, "t": "У якому слові на місці пропуску пишеться буква <b>и</b>?", "o": ["д_ревце", "в_сна", "т_пло", "з_мовий", "с_ло"], "a": 3, "w": "Перевіряємо наголосом: зи́ми — зимовий (и); ве́сни — весна, се́ла — село, те́плий — тепло, де́рево — деревце (е).", "k": "Ненаголошений е чи и перевіряй наголосом: зміни слово так, щоб сумнівний звук став наголошеним (весна — ве́сни, зима — зи́ми)."}, {"id": "a7", "p": 3, "v": 1, "n": 7, "t": "У якому реченні всі слова написано правильно — з великої чи з малої букви?", "o": ["моя сестра Олена любить читати.", "Наша Школа стоїть біля річки Рось.", "Кіт мурчик спить на печі.", "Ми їздили до бабусі в карпати.", "Наш пес Бровко живе біля хати."], "a": 4, "w": "Карпати — назва гір, Мурчик — кличка, тож із великої букви; речення починається з великої букви; «школа» — звичайна назва, з малої. Правильно лише: «Наш пес Бровко живе біля хати».", "k": "З великої букви пишемо початок речення, імена, прізвища, клички тварин, назви міст, сіл, річок, гір, країн."}, {"id": "a8", "p": 3, "v": 1, "n": 8, "t": "Яке слово відповідає на питання <b>хто?</b>", "o": ["вітер", "лелека", "дуб", "річка", "книжка"], "a": 1, "w": "На питання хто? відповідають назви людей і тварин. Лелека — птах: хто? лелека. Дуб, вітер, річка, книжка — що?", "k": "Хто? — про людей і тварин (живих істот), що? — про все інше."}, {"id": "a9", "p": 4, "v": 1, "n": 9, "t": "Яке слово <b>не</b> є спільнокореневим до слова «вода»?", "o": ["підводний", "водиця", "водоспад", "водій", "водяний"], "a": 3, "w": "Водяний, підводний, водиця, водоспад — усі про воду. А водій — від слова «водити» (водить машину), до води не має стосунку.", "k": "Спільнокореневі слова мають спільну частину (корінь) і споріднене значення. Схожі букви ще не означають спільного кореня."}, {"id": "a10", "p": 4, "v": 1, "n": 10, "t": "У якому слові є префікс?", "o": ["книжка", "переліт", "дубок", "листок", "річка"], "a": 1, "w": "Переліт: пере- + літ (летіти). Префікс стоїть перед коренем. У словах листок, дубок, книжка, річка є корінь і суфікс, а префікса немає.", "k": "Префікс стоїть перед коренем і утворює нове слово: летіти — перелетіти, біг — пробіг."}, {"id": "a11", "p": 4, "v": 1, "n": 11, "t": "Яке слово є дієсловом?", "o": ["біг", "бігун", "біжить", "швидко", "бігова"], "a": 2, "w": "Біжить — що робить? Це дієслово. Бігун, біг — хто? що? (іменники), бігова — яка? (прикметник), швидко — як?", "k": "Частину мови визначай за питанням: хто? що? — іменник; який? яка? яке? — прикметник; що робить? що зробив? — дієслово."}, {"id": "a12", "p": 4, "v": 1, "n": 12, "t": "Яке слово вживається тільки в множині?", "o": ["столи", "ложки", "ножиці", "олівці", "книжки"], "a": 2, "w": "Можна сказати «олівець», «книжка», «ложка», «стіл», а однини від слова «ножиці» немає — так само, як від «окуляри», «двері», «штани».", "k": "Деякі іменники мають лише форму множини: ножиці, окуляри, двері, ворота, штани, санки."}, {"id": "a13", "p": 4, "v": 1, "n": 13, "t": "Яка пара слів — антоніми?", "o": ["сміливий — хоробрий", "високий — низький", "тиша — спокій", "дорога — шлях", "веселий — радісний"], "a": 1, "w": "Антоніми — слова з протилежним значенням: високий — низький. Інші пари близькі за значенням (це синоніми).", "k": "Синоніми — близькі за значенням слова, антоніми — протилежні."}, {"id": "a14", "p": 4, "v": 1, "n": 14, "t": "Що означає вислів «бити байдики»?", "o": ["грати в м’яча", "битися", "сваритися", "ледарювати", "працювати"], "a": 3, "w": "«Бити байдики» — нічого не робити, ледарювати.", "k": "Фразеологізм — стійкий вислів, значення якого не складається зі значень окремих слів. Його треба знати, як окреме слово."}, {"id": "a15", "p": 4, "v": 1, "n": 15, "t": "Яке речення спонукальне?", "o": ["Чи прийде Тарас?", "Надворі падає сніг.", "Ми йдемо до лісу.", "Котра година?", "Принеси, будь ласка, води."], "a": 4, "w": "Спонукальне речення спонукає до дії: прохання, порада, наказ. «Принеси, будь ласка, води» — прохання. Два інші — питальні, решта — розповідні.", "k": "За метою речення бувають розповідні (повідомляють), питальні (запитують) і спонукальні (просять, радять, наказують)."}, {"id": "a16", "p": 4, "v": 1, "n": 16, "t": "Яке слово пропущено в реченні «Над лісом сяяло ___ сонце»?", "o": ["яскраве", "яскравий", "яскравого", "яскраві", "яскрава"], "a": 0, "w": "Сонце — воно (середній рід), тож і прикметник середнього роду: яскраве сонце.", "k": "Прикметник має той самий рід і число, що й іменник, з яким він пов’язаний: він — яскравий, вона — яскрава, воно — яскраве."}, {"id": "a17", "p": 5, "v": 1, "n": 17, "t": "Скільки звуків у слові «щастя»?", "o": ["4", "5", "6", "7", "8"], "a": 2, "w": "Щ позначає два звуки [шч], я після приголосного — один звук [а] (і м’якість попереднього): [шчас’т’а] — 6 звуків, хоч букв лише 5.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "a18", "p": 5, "v": 1, "n": 18, "t": "Знайди підмет і присудок у реченні «Уранці на галявині защебетали пташки».", "o": ["уранці защебетали", "пташки защебетали", "на галявині пташки", "пташки на галявині", "галявині защебетали"], "a": 1, "w": "Про кого йдеться? — пташки (підмет). Що зробили? — защебетали (присудок).", "k": "Граматична основа — підмет (хто? що?) і присудок (що робить? що зробив?). Спершу знайди, про кого чи про що йдеться, а потім — що він робить."}, {"id": "a19", "p": 5, "v": 1, "n": 19, "t": "Закінчи прислів’я: «Вік живи — вік …»", "o": ["трудись", "співай", "мрій", "радій", "учись"], "a": 4, "w": "Прислів’я «Вік живи — вік учись» означає: учитися можна і треба все життя.", "k": "Прислів’я — мудрі вислови народу. Їх варто знати напам’ять і розуміти, коли їх кажуть."}, {"id": "a20", "p": 5, "v": 1, "n": 20, "t": "У якому вислові слово «золотий» ужито в <b>переносному</b> значенні?", "o": ["золотий ланцюжок", "золота монета", "золотий перстень", "золоті сережки", "золоті руки"], "a": 4, "w": "«Золоті руки» — вправні, умілі; золота там немає. В інших висловах річ справді із золота.", "k": "У прямому значенні слово називає саму річ чи ознаку, у переносному — щось схоже на неї: золоті руки, гострий розум, час біжить."}, {"id": "a21", "p": 5, "v": 1, "n": 21, "t": "У якому слові <b>немає</b> подвоєння приголосних?", "o": ["гілля", "щастя", "знання", "життя", "волосся"], "a": 1, "w": "Подвоєння маємо в словах життя, знання, гілля, волосся (звук подовжується). У слові «щастя» с і т — різні букви, подвоєння немає.", "k": "Подвоєння — дві однакові букви поспіль: життя, знання, Поділля. Перевір, чи справді букви однакові."}, {"id": "a22", "p": 5, "v": 1, "n": 22, "t": "Яке слово можна отримати зі слова «рис», замінивши лише першу букву, щоб вийшла назва звіра?", "o": ["лис", "кит", "лось", "кіт", "рись"], "a": 0, "w": "Рис → лис: замінили р на л. У слові «рись» додано ь, а в словах лось, кіт, кит змінилося більше букв.", "k": "Порівнюй слова по буквах: що змінилося, а що лишилося на місці."}, {"id": "a23", "p": 5, "v": 1, "n": 23, "t": "Скільки слів у реченні «Біля нашого будинку ростуть дві високі берези»?", "o": ["5", "6", "7", "8", "9"], "a": 2, "w": "Біля / нашого / будинку / ростуть / дві / високі / берези — 7 слів. Прийменник «біля» — теж окреме слово.", "k": "Прийменники (біля, на, у, з, до, під…) — окремі слова, їх теж рахуємо."}, {"id": "a24", "p": 5, "v": 1, "n": 24, "t": "Речення переплутано: 1) Діти зліпили великого сніговика. 2) Уночі випав перший сніг. 3) Уранці діти вибігли надвір. 4) Замість носа йому встромили моркву. У якому порядку їх розташувати, щоб вийшла розповідь?", "o": ["2, 3, 4, 1", "3, 2, 1, 4", "1, 2, 3, 4", "2, 1, 3, 4", "2, 3, 1, 4"], "a": 4, "w": "Спершу випав сніг (2), уранці діти вибігли надвір (3), зліпили сніговика (1) і встромили йому моркву замість носа (4).", "k": "У розповіді події йдуть одна за одною: що сталося спочатку, що потім, чим закінчилося."}, {"id": "b1", "p": 3, "v": 2, "n": 1, "t": "Яке слово стоїть <b>останнім</b> за абеткою?", "o": ["бджола", "білка", "бабуся", "бузок", "борщ"], "a": 3, "w": "Перші букви однакові, тож порівнюємо другі: а (бабуся), д (бджола), і (білка), о (борщ), у (бузок). В абетці у — найдалі, тому останнім буде «бузок».", "k": "Якщо перші букви однакові, порівнюй другі, потім треті…"}, {"id": "b2", "p": 3, "v": 2, "n": 2, "t": "Яке слово правильно поділено для переносу?", "o": ["о-сінь", "яблук-о", "кукуруд-за", "ча-йник", "ко-ло-сок"], "a": 4, "w": "Не можна лишати чи переносити одну букву (о-сінь, яблук-о), відривати й від голосного (чай-ник) і розривати дз, коли це один звук (кукуру-дза). Правильно: ко-ло-сок.", "k": "Переносимо за складами, але не лишаємо одну букву, не відриваємо й і ь від попередньої букви, не розриваємо дж і дз, якщо це один звук."}, {"id": "b3", "p": 3, "v": 2, "n": 3, "t": "У якому слові наголос падає на <b>останній</b> склад?", "o": ["зошит", "читання", "подруга", "дошка", "кропива"], "a": 4, "w": "Правильно: кропива́, до́шка, чита́ння, по́друга, зо́шит. На останньому складі — лише «кропива́».", "k": "Наголос у деяких словах треба просто запам’ятати: кропива́, по́друга, чита́ння."}, {"id": "b4", "p": 3, "v": 2, "n": 4, "t": "У якому слові букв більше, ніж звуків?", "o": ["юшка", "їжак", "мак", "день", "Яна"], "a": 3, "w": "У слові «день» ь звука не позначає: 4 букви, 3 звуки. У словах юшка, їжак, Яна звуків більше, ніж букв, у «мак» — порівну.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "b5", "p": 3, "v": 2, "n": 5, "t": "У якому слові <b>немає</b> м’якого знака?", "o": ["день", "сіль", "кінь", "ніч", "радість"], "a": 3, "w": "Сіль, день, радість, кінь пишуться з ь. Після ч м’який знак не пишемо: ніч, піч, річ.", "k": "Ь пишемо після м’яких д, т, з, с, ц, л, н у кінці слова (сіль, день), але ніколи — після ч, ш, щ, ж."}, {"id": "b6", "p": 3, "v": 2, "n": 6, "t": "У якому слові на місці пропуску пишеться буква <b>е</b>?", "o": ["л_сток", "гр_би", "с_стра", "к_ти", "з_ма"], "a": 2, "w": "Се́стри — сестра (е). Лист — листок, гриб — гриби, кит — кити, зи́ми — зима (и).", "k": "Ненаголошений е чи и перевіряй наголосом: зміни слово так, щоб сумнівний звук став наголошеним (весна — ве́сни, зима — зи́ми)."}, {"id": "b7", "p": 3, "v": 2, "n": 7, "t": "Яке слово треба писати з <b>великої</b> букви?", "o": ["собака", "місто", "весна", "дніпро", "річка"], "a": 3, "w": "Дніпро — назва річки, власна назва, тому пишемо з великої букви. Річка, місто, собака, весна — звичайні назви.", "k": "З великої букви пишемо власні назви: імена, клички, назви річок, міст, країн."}, {"id": "b8", "p": 3, "v": 2, "n": 8, "t": "Яке слово відповідає на питання <b>що?</b>", "o": ["учитель", "кіт", "хмара", "лелека", "дівчинка"], "a": 2, "w": "Хмара — що? Дівчинка, учитель — люди, кіт, лелека — тварини: хто?", "k": "Хто? — про людей і тварин (живих істот), що? — про все інше."}, {"id": "b9", "p": 4, "v": 2, "n": 9, "t": "Яке слово <b>не</b> є спільнокореневим до слова «гора»?", "o": ["горянин", "горіти", "гірка", "гірський", "пригорок"], "a": 1, "w": "Гірський, пригорок, гірка, горянин — усі пов’язані з горою (о чергується з і). А «горіти» — про вогонь.", "k": "Спільнокореневі слова мають спільну частину (корінь) і споріднене значення. Схожі букви ще не означають спільного кореня."}, {"id": "b10", "p": 4, "v": 2, "n": 10, "t": "У якому слові корінь «ліс»?", "o": ["листя", "лісовий", "липа", "лізти", "лисиця"], "a": 1, "w": "Лісовий — від слова «ліс». Лисиця — корінь лис-, листя — лист-, лізти — ліз-, липа — лип-.", "k": "Щоб знайти корінь, добери спільнокореневі слова: ліс — лісовий — лісник."}, {"id": "b11", "p": 4, "v": 2, "n": 11, "t": "Яке слово є прикметником?", "o": ["зеленіти", "зелений", "зелено", "зелень", "зеленню"], "a": 1, "w": "Зелений — який? Це прикметник. Зелень, зеленню — що? чим? (іменник), зеленіти — що робити? (дієслово), зелено — як?", "k": "Частину мови визначай за питанням: хто? що? — іменник; який? яка? яке? — прикметник; що робить? що зробив? — дієслово."}, {"id": "b12", "p": 4, "v": 2, "n": 12, "t": "Яке слово жіночого роду?", "o": ["степ", "день", "біль", "кінь", "тінь"], "a": 4, "w": "Підставляємо «він», «вона»: вона — тінь; він — біль, степ, кінь, день.", "k": "Рід іменника легко перевірити словами «він — мій», «вона — моя», «воно — моє»."}, {"id": "b13", "p": 4, "v": 2, "n": 13, "t": "Яке слово — синонім до слова «сміливий»?", "o": ["швидкий", "веселий", "боязкий", "хоробрий", "сильний"], "a": 3, "w": "Сміливий і хоробрий — близькі за значенням. Боязкий — навпаки (антонім), а веселий, сильний, швидкий означають інше.", "k": "Синоніми — близькі за значенням слова, антоніми — протилежні."}, {"id": "b14", "p": 4, "v": 2, "n": 14, "t": "Що означає вислів «накивати п’ятами»?", "o": ["сховатися під ковдру", "танцювати", "утекти", "кивнути головою", "ходити навшпиньки"], "a": 2, "w": "«Накивати п’ятами» — швидко втекти.", "k": "Фразеологізм — стійкий вислів, значення якого не складається зі значень окремих слів. Його треба знати, як окреме слово."}, {"id": "b15", "p": 4, "v": 2, "n": 15, "t": "Яке речення треба закінчити знаком питання?", "o": ["Сьогодні тепла погода", "Принеси мені книжку", "Ми підемо в кіно", "Сонце сідає за обрій", "Коли почнуться канікули"], "a": 4, "w": "Питальне речення щось запитує: «Коли почнуться канікули?» Інші речення повідомляють або просять.", "k": "За метою речення бувають розповідні (повідомляють), питальні (запитують) і спонукальні (просять, радять, наказують)."}, {"id": "b16", "p": 4, "v": 2, "n": 16, "t": "Яке дієслово стоїть у <b>минулому</b> часі?", "o": ["малює", "малювала", "малюй", "малюватиме", "намалює"], "a": 1, "w": "Малювала — що робила? Це минулий час. Малює — теперішній, малюватиме й намалює — майбутній, малюй — прохання (наказ).", "k": "Час дієслова видно з питання: що робив? (минулий), що робить? (теперішній), що робитиме? що зробить? (майбутній)."}, {"id": "b17", "p": 5, "v": 2, "n": 17, "t": "Скільки звуків у слові «їжачок»?", "o": ["5", "6", "7", "8", "9"], "a": 2, "w": "Ї завжди позначає два звуки [йі]: [йіжачок] — й, і, ж, а, ч, о, к — 7 звуків, хоч букв 6.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "b18", "p": 5, "v": 2, "n": 18, "t": "У якому реченні «вітер» — підмет?", "o": ["Я люблю теплий вітер.", "Ми ховалися від вітру.", "Сильний вітер гнув дерева.", "Діти чули вітер у полі.", "Мама зачинила вікно від вітру."], "a": 2, "w": "У реченні «Сильний вітер гнув дерева» вітер сам діє: що гнув дерева? — вітер. В інших реченнях діють діти, я, ми, мама, а вітер — лише те, про що кажуть.", "k": "Граматична основа — підмет (хто? що?) і присудок (що робить? що зробив?). Спершу знайди, про кого чи про що йдеться, а потім — що він робить."}, {"id": "b19", "p": 5, "v": 2, "n": 19, "t": "Яке прислів’я — про дружбу?", "o": ["Що посієш, те й пожнеш.", "Старий друг краще нових двох.", "Вік живи — вік учись.", "Поспішиш — людей насмішиш.", "Без труда нема плода."], "a": 1, "w": "«Старий друг краще нових двох» — про те, як цінувати перевірену дружбу. Інші прислів’я — про працю, навчання, поспіх.", "k": "Прислів’я — мудрі вислови народу. Їх варто знати напам’ять і розуміти, коли їх кажуть."}, {"id": "b20", "p": 5, "v": 2, "n": 20, "t": "У якому реченні слово «ніс» ужито в <b>переносному</b> значенні?", "o": ["Ніс човна врізався в пісок.", "Дівчинка застудила ніс.", "Кіт облизав свій ніс.", "У зайця рожевий ніс.", "Комар сів мені на ніс."], "a": 0, "w": "Ніс човна — передня частина човна, схожа за місцем на ніс. В інших реченнях — справжній ніс тварини чи людини.", "k": "У прямому значенні слово називає саму річ чи ознаку, у переносному — щось схоже на неї: ніс човна, ніжка стола."}, {"id": "b21", "p": 5, "v": 2, "n": 21, "t": "У якому слові дз позначає <b>один</b> звук?", "o": ["підземний", "підзаголовок", "дзвоник", "відзначити", "надзвичайний"], "a": 2, "w": "Дз — один звук, коли обидві букви в одній частині слова: дзвоник. У словах під-земний, від-значити, над-звичайний, під-заголовок д закінчує префікс, а з починає корінь — це два звуки.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "b22", "p": 5, "v": 2, "n": 22, "t": "Переставивши букви в слові «сосна», можна отримати слово…", "o": ["насос", "носок", "сонце", "сова", "санки"], "a": 0, "w": "С, о, с, н, а → н, а, с, о, с: насос. В інших словах є букви, яких у слові «сосна» немає, або їх інша кількість.", "k": "Анаграма — слово з тих самих букв, тільки переставлених. Перевір кожну букву і скільки разів вона трапляється."}, {"id": "b23", "p": 5, "v": 2, "n": 23, "t": "У якому рядку слова розміщено за абеткою?", "o": ["абрикос, вишня, груша, черешня", "абрикос, груша, вишня, черешня", "вишня, абрикос, груша, черешня", "груша, вишня, абрикос, черешня", "абрикос, вишня, черешня, груша"], "a": 0, "w": "Перші букви: а, в, г, ч — саме в такому порядку вони йдуть в абетці.", "k": "Порівнюй перші букви слів і перевіряй їх за абеткою."}, {"id": "b24", "p": 5, "v": 2, "n": 24, "t": "Яке речення <b>зайве</b> в розповіді про зиму: «Узимку випало багато снігу. Діти катаються на санчатах. Улітку ми купалися в річці. Увечері всі гріються біля печі»?", "o": ["Улітку ми купалися в річці.", "Зайвого речення немає.", "Діти катаються на санчатах.", "Узимку випало багато снігу.", "Увечері всі гріються біля печі."], "a": 0, "w": "Розповідь про зиму, а речення «Улітку ми купалися в річці» — про літо. Воно зайве.", "k": "Усі речення тексту мають стосуватися однієї теми."}, {"id": "c1", "p": 3, "v": 3, "n": 1, "t": "Скільки букв в українській абетці?", "o": ["30", "31", "32", "33", "34"], "a": 3, "w": "В українській абетці 33 букви: від А до Я, разом із Ґ, Є, І, Ї, Й і Ь.", "k": "Повтори абетку по порядку, особливо місця, де стоять Ґ, Є, І, Ї, Й, Ь."}, {"id": "c2", "p": 3, "v": 3, "n": 2, "t": "У якому слові три склади?", "o": ["кукурудза", "дуб", "калина", "черепаха", "сонце"], "a": 2, "w": "Ка-ли-на — три склади (три голосні). Сон-це — два, дуб — один, че-ре-па-ха і ку-ку-ру-дза — по чотири.", "k": "Скільки в слові голосних звуків, стільки й складів."}, {"id": "c3", "p": 3, "v": 3, "n": 3, "t": "У якому слові наголос поставлено <b>правильно</b>?", "o": ["чи́тання", "фарту́х", "кро́пива", "листо́пад", "ре́мінь"], "a": 1, "w": "Правильно: фарту́х, чита́ння, кропива́, листопа́д, ремі́нь.", "k": "Наголос у деяких словах треба просто запам’ятати: фарту́х, ремі́нь, листопа́д."}, {"id": "c4", "p": 3, "v": 3, "n": 4, "t": "Скільки голосних звуків у слові «весела»?", "o": ["1", "2", "3", "4", "5"], "a": 2, "w": "В-е-с-е-л-а: голосні е, е, а — три.", "k": "Голосні звуки: [а], [о], [у], [е], [и], [і]. Їх можна співати."}, {"id": "c5", "p": 3, "v": 3, "n": 5, "t": "У якому слові на місці пропуску треба поставити апостроф?", "o": ["св_ято", "р_ясний", "бур_як", "мавп_ячий", "пір_я"], "a": 4, "w": "Пір’я: р у кінці складу, далі я вимовляється як [йа] — пишемо апостроф. Буряк, рясний — р м’який, апостроф не потрібен; мавпячий, свято — перед губним стоїть інший приголосний.", "k": "Апостроф пишемо після б, п, в, м, ф і р (у кінці складу) перед я, ю, є, ї, коли вони вимовляються як [йа], [йу], [йе], [йі]. Не пишемо, якщо перед б, п, в, м, ф стоїть приголосний кореня (крім р): свято, цвях."}, {"id": "c6", "p": 3, "v": 3, "n": 6, "t": "У якому слові на місці пропуску пишеться буква <b>и</b>?", "o": ["д_ревце", "с_ло", "в_сна", "л_сти", "т_пло"], "a": 3, "w": "Лист — листи (и). Се́ла — село, ве́сни — весна, де́рево — деревце, те́плий — тепло (е).", "k": "Ненаголошений е чи и перевіряй наголосом: зміни слово так, щоб сумнівний звук став наголошеним (весна — ве́сни, зима — зи́ми)."}, {"id": "c7", "p": 3, "v": 3, "n": 7, "t": "Скільки слів у реченні треба написати з великої букви: «моя подруга оксана живе у львові»?", "o": ["1", "2", "3", "4", "5"], "a": 2, "w": "Моя — початок речення, Оксана — ім’я, Львові — назва міста. Разом три слова.", "k": "З великої букви пишемо початок речення, імена, прізвища, клички тварин, назви міст, сіл, річок, гір, країн."}, {"id": "c8", "p": 3, "v": 3, "n": 8, "t": "Яке слово називає <b>дію</b>?", "o": ["спів", "пісня", "співає", "співочий", "співак"], "a": 2, "w": "Співає — що робить? Це дія. Спів, пісня — що?, співак — хто?, співочий — який?", "k": "Частину мови визначай за питанням: хто? що? — іменник; який? яка? яке? — прикметник; що робить? що зробив? — дієслово."}, {"id": "c9", "p": 4, "v": 3, "n": 9, "t": "Яке слово спільнокореневе до слова «сніг»?", "o": ["сніданок", "сніжинка", "сонце", "снитися", "сніп"], "a": 1, "w": "Сніжинка — від слова «сніг» (г чергується з ж). Сніданок, снитися, сніп, сонце до снігу не мають стосунку.", "k": "Спільнокореневі слова мають спільну частину (корінь) і споріднене значення. Схожі букви ще не означають спільного кореня."}, {"id": "c10", "p": 4, "v": 3, "n": 10, "t": "У якому слові <b>нульове</b> закінчення?", "o": ["кіт", "кішка", "котові", "коти", "кошеня"], "a": 0, "w": "Кіт — коти — котові: у формі «кіт» закінчення немає звуків, воно нульове. Кішк-а, кот-и, кот-ові, кошен-я мають закінчення.", "k": "Закінчення — змінна частина слова. Змінюй слово (кіт — кота — котові), щоб побачити, де воно."}, {"id": "c11", "p": 4, "v": 3, "n": 11, "t": "Яке слово є іменником?", "o": ["радісно", "радість", "радісний", "радо", "радіти"], "a": 1, "w": "Радість — що? Це іменник. Радіти — що робити?, радісний — який?, радісно, радо — як?", "k": "Частину мови визначай за питанням: хто? що? — іменник; який? яка? яке? — прикметник; що робить? що зробив? — дієслово."}, {"id": "c12", "p": 4, "v": 3, "n": 12, "t": "Яке слово вживається тільки в однині?", "o": ["дерево", "молоко", "річка", "книга", "стіл"], "a": 1, "w": "Можна сказати книги, столи, річки, дерева, а «молоко» множини не має.", "k": "Деякі іменники мають лише однину (молоко, мед, цукор), а деякі — лише множину (ножиці, двері)."}, {"id": "c13", "p": 4, "v": 3, "n": 13, "t": "Добери антонім до слова «холодний».", "o": ["морозний", "крижаний", "зимовий", "гарячий", "прохолодний"], "a": 3, "w": "Антонім — протилежне за значенням слово: холодний — гарячий. Морозний, крижаний, прохолодний, зимовий — навпаки, близькі за значенням.", "k": "Синоніми — близькі за значенням слова, антоніми — протилежні."}, {"id": "c14", "p": 4, "v": 3, "n": 14, "t": "Що означає вислів «як кіт наплакав»?", "o": ["голосно", "швидко", "дуже багато", "дуже сумно", "дуже мало"], "a": 4, "w": "«Як кіт наплакав» — дуже мало.", "k": "Фразеологізм — стійкий вислів, значення якого не складається зі значень окремих слів. Його треба знати, як окреме слово."}, {"id": "c15", "p": 4, "v": 3, "n": 15, "t": "Яке речення питальне? (Розділові знаки в кінці прибрано.)", "o": ["Я бачив веселку", "Веселка з’явилася після дощу", "Чи бачив ти веселку", "Подивись на веселку", "Над полем засяяла веселка"], "a": 2, "w": "Речення «Чи бачив ти веселку?» запитує — слово «чи» підказує питання. Інші повідомляють або просять.", "k": "За метою речення бувають розповідні (повідомляють), питальні (запитують) і спонукальні (просять, радять, наказують)."}, {"id": "c16", "p": 4, "v": 3, "n": 16, "t": "Яке слово пропущено в реченні «На столі лежить ___ яблуко»?", "o": ["червоного", "червоні", "червоний", "червоне", "червона"], "a": 3, "w": "Яблуко — воно (середній рід), тож і прикметник середнього роду: червоне яблуко.", "k": "Прикметник має той самий рід і число, що й іменник, з яким він пов’язаний: він — червоний, вона — червона, воно — червоне."}, {"id": "c17", "p": 5, "v": 3, "n": 17, "t": "У якому слові звуків більше, ніж букв, аж на <b>два</b>?", "o": ["щука", "яблуко", "їжак", "яєчня", "день"], "a": 3, "w": "Яєчня: я на початку — [йа], є після голосного — [йе], тож [йайечн’а] — 7 звуків, а букв 5. У щука, їжак, яблуко звуків більше лише на один, у «день» — навпаки, на один менше.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "c18", "p": 5, "v": 3, "n": 18, "t": "Знайди присудок у реченні «Високо в небі пливуть білі хмари».", "o": ["білі", "пливуть", "високо", "хмари", "в небі"], "a": 1, "w": "Про що йдеться? — хмари (підмет). Що роблять? — пливуть (присудок).", "k": "Граматична основа — підмет (хто? що?) і присудок (що робить? що зробив?). Спершу знайди, про кого чи про що йдеться, а потім — що він робить."}, {"id": "c19", "p": 5, "v": 3, "n": 19, "t": "Тарас поспішав, робив домашнє завдання абияк і наробив помилок. Яке прислів’я пасує до цієї історії?", "o": ["Старий друг краще нових двох.", "Під лежачий камінь вода не тече.", "Поспішиш — людей насмішиш.", "Хліб — усьому голова.", "Вік живи — вік учись."], "a": 2, "w": "Тарас поспішав — і вийшло погано. Саме про це прислів’я «Поспішиш — людей насмішиш».", "k": "Прислів’я — мудрі вислови народу. Їх варто знати напам’ять і розуміти, коли їх кажуть."}, {"id": "c20", "p": 5, "v": 3, "n": 20, "t": "У якому реченні слово «біжить» ужито в <b>переносному</b> значенні?", "o": ["Хлопчик біжить до школи.", "Час біжить швидко.", "Пес біжить за м’ячем.", "Заєць біжить від лисиці.", "Кінь біжить по полю."], "a": 1, "w": "Час не має ніг — «біжить» тут означає «швидко минає». В інших реченнях справді біжать.", "k": "У прямому значенні слово називає саму дію чи річ, у переносному — щось схоже на неї: час біжить, дощ іде."}, {"id": "c21", "p": 5, "v": 3, "n": 21, "t": "У якому слові є подвоєння?", "o": ["весняний", "сонячний", "олов’яний", "знання", "дерев’яний"], "a": 3, "w": "Знання — дві букви н поспіль. Весняний, сонячний, олов’яний, дерев’яний пишемо з однією н.", "k": "Подвоєння — дві однакові букви поспіль: життя, знання, Поділля. Перевір, чи справді букви однакові."}, {"id": "c22", "p": 5, "v": 3, "n": 22, "t": "Яке слово <b>не</b> можна скласти з букв слова «кукурудза»?", "o": ["друк", "руда", "кора", "рука", "курка"], "a": 2, "w": "У слові «кукурудза» немає букви о, тож «кора» не вийде. Рука, друк, курка, руда складаються з букв к, у, р, д, а, які там є (к навіть дві).", "k": "Перевір кожну букву потрібного слова: чи є вона у вихідному слові і чи вистачить її."}, {"id": "c23", "p": 5, "v": 3, "n": 23, "t": "Скільки слів у реченні «На подвір’ї під старою грушею спить рудий кіт»?", "o": ["6", "7", "8", "9", "10"], "a": 2, "w": "На / подвір’ї / під / старою / грушею / спить / рудий / кіт — 8 слів. Прийменники «на» і «під» — окремі слова.", "k": "Прийменники (біля, на, у, з, до, під…) — окремі слова, їх теж рахуємо."}, {"id": "c24", "p": 5, "v": 3, "n": 24, "t": "Прочитай текст: «Навесні шпаки повернулися з теплих країв. Вони знайшли свою стару шпаківню на березі. Птахи почали лагодити гніздечко, носити травинки й пір’їнки». Який заголовок найкраще підходить?", "o": ["Береза", "Як я відпочивав улітку", "Осінній дощ", "Шпаки повернулися додому", "Зима в лісі"], "a": 3, "w": "Текст про те, як шпаки навесні повернулися до своєї шпаківні. Заголовок має передавати головне: «Шпаки повернулися додому».", "k": "Заголовок передає тему або головну думку тексту."}, {"id": "d1", "p": 3, "v": 4, "n": 1, "t": "Яке слово починається з букви, що стоїть в абетці одразу після <b>І</b>?", "o": ["ірис", "їжак", "ящірка", "йорж", "кит"], "a": 1, "w": "…И, І, Ї, Й, К… Після І стоїть Ї, з неї починається слово «їжак».", "k": "Повтори абетку по порядку, особливо місця, де стоять Ґ, Є, І, Ї, Й, Ь."}, {"id": "d2", "p": 3, "v": 4, "n": 2, "t": "Скільки складів у слові «олівець»?", "o": ["2", "3", "4", "5", "6"], "a": 1, "w": "О-лі-вець: голосні о, і, е — три склади.", "k": "Скільки в слові голосних звуків, стільки й складів."}, {"id": "d3", "p": 3, "v": 4, "n": 3, "t": "У якому слові наголос падає на <b>другий</b> склад?", "o": ["дошка", "кропива", "фартух", "листопад", "випадок"], "a": 2, "w": "Правильно: фарту́х (другий склад), ви́падок і до́шка (перший), кропива́ й листопа́д (третій).", "k": "Наголос у деяких словах треба просто запам’ятати: фарту́х, ви́падок, кропива́."}, {"id": "d4", "p": 3, "v": 4, "n": 4, "t": "Яка буква <b>не</b> позначає звука?", "o": ["буква й", "м’який знак", "буква я", "буква щ", "буква ї"], "a": 1, "w": "М’який знак звука не має — він лише показує, що попередній приголосний м’який. Я, щ, ї позначають навіть по два звуки, й — один.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "d5", "p": 3, "v": 4, "n": 5, "t": "У якому слові на місці пропуску апостроф <b>не</b> потрібен?", "o": ["п_ять", "кав_ярня", "сім_я", "цв_ях", "м_ясо"], "a": 3, "w": "М’ясо, п’ять, сім’я, кав’ярня пишемо з апострофом. У слові «цвях» перед в стоїть ц — інший приголосний кореня, тож апостроф не пишемо.", "k": "Апостроф пишемо після б, п, в, м, ф і р (у кінці складу) перед я, ю, є, ї, коли вони вимовляються як [йа], [йу], [йе], [йі]. Не пишемо, якщо перед б, п, в, м, ф стоїть приголосний кореня (крім р): свято, цвях."}, {"id": "d6", "p": 3, "v": 4, "n": 6, "t": "У якому слові на місці пропуску пишеться буква <b>е</b>?", "o": ["т_пло", "гр_бок", "л_сток", "з_ма", "в_шня"], "a": 0, "w": "Те́плий — тепло (е). Зи́ми — зима, лист — листок, гриб — грибок, ви́шня (и).", "k": "Ненаголошений е чи и перевіряй наголосом: зміни слово так, щоб сумнівний звук став наголошеним (весна — ве́сни, зима — зи́ми)."}, {"id": "d7", "p": 3, "v": 4, "n": 7, "t": "У якому рядку <b>всі</b> слова треба писати з великої букви?", "o": ["україна, столиця, київ", "кіт, мурко, село", "київ, дніпро, тарас", "місто, дніпро, оксана", "київ, річка, тарас"], "a": 2, "w": "Київ (місто), Дніпро (річка), Тарас (ім’я) — усі власні назви. В інших рядках є звичайні назви: річка, місто, кіт, село, столиця.", "k": "З великої букви пишемо власні назви: імена, клички, назви річок, міст, країн."}, {"id": "d8", "p": 3, "v": 4, "n": 8, "t": "Яке слово відповідає на питання <b>яка?</b>", "o": ["м’яко", "кішка", "муркоче", "пухнаста", "клубочок"], "a": 3, "w": "Пухнаста — яка? Це ознака. Кішка — хто?, муркоче — що робить?, м’яко — як?, клубочок — що?", "k": "Частину мови визначай за питанням: хто? що? — іменник; який? яка? яке? — прикметник; що робить? що зробив? — дієслово."}, {"id": "d9", "p": 4, "v": 4, "n": 9, "t": "У якому рядку всі слова — спільнокореневі?", "o": ["вода, водій, водичка", "ліс, лисиця, лісник", "гора, горіти, гірка", "ліс, лісовий, лісник", "сніг, сніданок, сніжок"], "a": 3, "w": "Ліс, лісовий, лісник — усі про ліс. В інших рядках є «чуже» слово: лисиця, водій, сніданок, горіти.", "k": "Спільнокореневі слова мають спільну частину (корінь) і споріднене значення. Схожі букви ще не означають спільного кореня."}, {"id": "d10", "p": 4, "v": 4, "n": 10, "t": "У якому слові є префікс <b>при-</b>?", "o": ["прибіг", "прірва", "пиріг", "принтер", "приз"], "a": 0, "w": "Прибіг: при- + біг (бігти → прибігти). У словах приз, принтер, пиріг, прірва немає префікса при-: це частина кореня або інші букви.", "k": "Префікс стоїть перед коренем і утворює нове слово: бігти — прибігти, летіти — прилетіти."}, {"id": "d11", "p": 4, "v": 4, "n": 11, "t": "У якому рядку лише дієслова?", "o": ["читання, писати, малюнок", "читає, писав, малюнок", "читач, письмо, малюнок", "читати, письмовий, малює", "читати, писати, малювати"], "a": 4, "w": "Читати, писати, малювати — що робити? Усі дієслова. В інших рядках є іменники (читання, малюнок, читач, письмо) чи прикметник (письмовий).", "k": "Частину мови визначай за питанням: хто? що? — іменник; який? яка? яке? — прикметник; що робить? що зробив? — дієслово."}, {"id": "d12", "p": 4, "v": 4, "n": 12, "t": "Яке слово середнього роду?", "o": ["калюжа", "струмок", "озеро", "ставок", "річка"], "a": 2, "w": "Воно — озеро (середній рід). Вона — річка, калюжа; він — ставок, струмок.", "k": "Рід іменника легко перевірити словами «він — мій», «вона — моя», «воно — моє»."}, {"id": "d13", "p": 4, "v": 4, "n": 13, "t": "У якому рядку слова — синоніми?", "o": ["сонце, місяць, зоря", "великий, малий, середній", "день, ніч, ранок", "веселий, сумний, радісний", "дорога, шлях, путь"], "a": 4, "w": "Дорога, шлях, путь — близькі за значенням, це синоніми. В інших рядках слова різні або навіть протилежні.", "k": "Синоніми — близькі за значенням слова, антоніми — протилежні."}, {"id": "d14", "p": 4, "v": 4, "n": 14, "t": "Що означає вислів «пекти раків»?", "o": ["готувати обід", "червоніти від сорому", "ловити раків", "довго сидіти біля вогню", "сердитися"], "a": 1, "w": "«Пекти раків» — дуже почервоніти (від сорому чи ніяковості), як варений рак.", "k": "Фразеологізм — стійкий вислів, значення якого не складається зі значень окремих слів. Його треба знати, як окреме слово."}, {"id": "d15", "p": 4, "v": 4, "n": 15, "t": "Який знак треба поставити в кінці речення «Котра зараз година»?", "o": ["!", "?", ".", ",", ":"], "a": 1, "w": "Речення запитує про час — це питальне речення, тож у кінці знак питання.", "k": "Розповідне речення закінчуємо крапкою, питальне — знаком питання, а речення з сильним почуттям — знаком оклику."}, {"id": "d16", "p": 4, "v": 4, "n": 16, "t": "Яке дієслово стоїть у <b>майбутньому</b> часі?", "o": ["читали", "читала", "прочитаю", "читаю", "читав"], "a": 2, "w": "Прочитаю — що зроблю? Це майбутній час. Читав, читала, читали — минулий, читаю — теперішній.", "k": "Час дієслова видно з питання: що робив? (минулий), що робить? (теперішній), що робитиме? що зробить? (майбутній)."}, {"id": "d17", "p": 5, "v": 4, "n": 17, "t": "Скільки звуків у слові «джміль»?", "o": ["3", "4", "5", "6", "7"], "a": 1, "w": "Дж — один звук, ь звука не має: [джм’іл’] — 4 звуки, хоча букв 6.", "k": "Я, ю, є, ї на початку слова і після голосного позначають два звуки ([йа], [йу], [йе], [йі]); ї — завжди два. Щ — два звуки [шч]. Дж і дз в одній частині слова — один звук. Ь звука не позначає."}, {"id": "d18", "p": 5, "v": 4, "n": 18, "t": "Укажи граматичну основу речення «Діти посадили біля школи молоді яблуньки».", "o": ["біля школи посадили", "посадили яблуньки", "діти біля школи", "діти посадили", "молоді яблуньки"], "a": 3, "w": "Хто? — діти (підмет). Що зробили? — посадили (присудок).", "k": "Граматична основа — підмет (хто? що?) і присудок (що робить? що зробив?). Спершу знайди, про кого чи про що йдеться, а потім — що він робить."}, {"id": "d19", "p": 5, "v": 4, "n": 19, "t": "Закінчи прислів’я: «Що посієш, …»", "o": ["те й пожнеш", "те й з’їси", "те й купиш", "те й побачиш", "те й виросте"], "a": 0, "w": "«Що посієш, те й пожнеш» — що зробиш, такий і результат отримаєш.", "k": "Прислів’я — мудрі вислови народу. Їх варто знати напам’ять і розуміти, коли їх кажуть."}, {"id": "d20", "p": 5, "v": 4, "n": 20, "t": "У якому вислові слово «гострий» ужито в <b>прямому</b> значенні?", "o": ["гострий ніж", "гостре слово", "гострий розум", "гострий біль", "гострий зір"], "a": 0, "w": "Ніж справді гострий — у нього тонке лезо. Гострий зір, розум, слово, біль — це переносне значення.", "k": "У прямому значенні слово називає саму річ чи ознаку, у переносному — щось схоже на неї: гострий зір, золоті руки."}, {"id": "d21", "p": 5, "v": 4, "n": 21, "t": "У якому слові на місці пропуску пишеться м’який знак?", "o": ["брат_ський", "мор_ський", "україн_ський", "київ_ський", "сіл_ський"], "a": 4, "w": "Сільський — від слова «село»: після л перед -ськ- пишемо ь. Український, київський, братський, морський пишемо без ь.", "k": "Перед -ськ- після л пишемо ь (сільський), а після н, р, в, т — ні: український, морський, київський, братський."}, {"id": "d22", "p": 5, "v": 4, "n": 22, "t": "У слові «мак» заміни першу букву так, щоб вийшла назва тварини, що живе в річці.", "o": ["так", "сак", "бак", "рак", "лак"], "a": 3, "w": "Мак → рак: замінили м на р, і вийшла назва тварини, що живе у воді.", "k": "Порівнюй слова по буквах: що змінилося, а що лишилося на місці."}, {"id": "d23", "p": 5, "v": 4, "n": 23, "t": "Яке слово може означати і кисть руки малюка, і предмет для письма, і те, за що відчиняють двері?", "o": ["олівець", "долоня", "ручка", "пензлик", "клямка"], "a": 2, "w": "Ручка — і маленька рука, і річ для письма, і дверна ручка. Це багатозначне слово.", "k": "Багатозначне слово має кілька пов’язаних між собою значень: ручка, ніжка, носик."}, {"id": "d24", "p": 5, "v": 4, "n": 24, "t": "Речення переплутано: 1) Ми посадили насіння в землю. 2) Улітку виросли великі соняшники. 3) Навесні тато скопав грядку. 4) Ми щодня поливали паростки. У якому порядку їх розташувати, щоб вийшла розповідь?", "o": ["2, 3, 1, 4", "3, 1, 2, 4", "1, 3, 4, 2", "3, 1, 4, 2", "3, 4, 1, 2"], "a": 3, "w": "Навесні тато скопав грядку (3), ми посадили насіння (1), поливали паростки (4), а влітку виросли соняшники (2).", "k": "У розповіді події йдуть одна за одною: що сталося спочатку, що потім, чим закінчилося."}];
+const REAL={"v1": {"title": "Варіант 1", "date": "24 завдання · 60 хвилин", "ids": ["a1", "a2", "a3", "a4", "a5", "a6", "a7", "a8", "a9", "a10", "a11", "a12", "a13", "a14", "a15", "a16", "a17", "a18", "a19", "a20", "a21", "a22", "a23", "a24"]}, "v2": {"title": "Варіант 2", "date": "24 завдання · 60 хвилин", "ids": ["b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8", "b9", "b10", "b11", "b12", "b13", "b14", "b15", "b16", "b17", "b18", "b19", "b20", "b21", "b22", "b23", "b24"]}, "v3": {"title": "Варіант 3", "date": "24 завдання · 60 хвилин", "ids": ["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10", "c11", "c12", "c13", "c14", "c15", "c16", "c17", "c18", "c19", "c20", "c21", "c22", "c23", "c24"]}, "v4": {"title": "Варіант 4", "date": "24 завдання · 60 хвилин", "ids": ["d1", "d2", "d3", "d4", "d5", "d6", "d7", "d8", "d9", "d10", "d11", "d12", "d13", "d14", "d15", "d16", "d17", "d18", "d19", "d20", "d21", "d22", "d23", "d24"]}};
+const F={},GEN={};
+const pool=()=>P.slice().sort((a,b)=>a.p-b.p||a.n-b.n||a.v-b.v);
+const L=["А","Б","В","Г","Д"];
+const KEY="ukrmova3-v1-";
+const byId=Object.fromEntries(P.map(q=>[q.id,q]));
+const $=s=>document.querySelector(s);
+const app=$("#app");
+const store={get(k){try{return JSON.parse(localStorage.getItem(KEY+k))}catch(e){return null}},set(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}}};
+const ptsL=p=>p===5?"5 балів":p+" бали";
+const plz=n=>{const a=n%10,b=n%100;return a>=5||a===0||(b>=11&&b<=14)?"завдань":"завдання"};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};
+const valid=r=>r&&Array.isArray(r.ids)&&r.ids.length&&r.ids.every(id=>byId[id])&&r.ans&&typeof r.ans==="object";
+const srcL=q=>`Варіант ${q.v}, завдання ${q.n}`;
+const optL=(q,i)=>`${L[i]} (${q.o[i]})`;
+let S=null;
+const bestKey=r=>r.variant?"best-"+r.variant:"best-mix";
+const runName=r=>r.variant?REAL[r.variant].title:(r.mode==="olymp"?"Випадкова олімпіада":"Тренування");
+const rng=s=>{let a=s>>>0;const f=()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+ const i=(x,y)=>x+Math.floor(f()*(y-x+1));return{f,i,p:a=>a[Math.floor(f()*a.length)],sh:a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(f()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a},b:(q=.5)=>f()<q}};
+
+for(const q of P){q.W=q.w;q.w=q.w.replace(/@(\d)/g,(m,d)=>L[+d])}
+let mix=store.get("mix")===true;
+const ICache={};
+function I(id,run){run=run||S;const q=byId[id];const sd=run&&run.sd&&run.sd[id];if(sd==null)return q;
+  const key=id+":"+sd;if(ICache[key])return ICache[key];const per=rng(sd^0x5bd1e995).sh([0,1,2,3,4]);
+  return ICache[key]=Object.assign({},q,{o:per.map(i=>q.o[i]),a:per.indexOf(q.a),w:q.W.replace(/@(\d)/g,(m,d)=>L[per.indexOf(+d)])})}
+function save(){if(S)store.set("run",S)}
+function newRun(mode,ids,variant){
+  if(variant){ids=REAL[variant].ids.slice()}
+  const pl=pool();
+  if(!ids)ids=mode==="olymp"?Array.from({length:24},(_,i)=>shuffle(pl.filter(q=>q.n===i+1))[0].id):pl.map(q=>q.id);
+  S={mode,variant:variant||null,ids,ans:{},cur:0,done:false,started:Date.now(),deadline:mode==="olymp"?Date.now()+60*60000:null,sd:mix?Object.fromEntries(ids.map(id=>[id,Math.floor(Math.random()*4294967296)>>>0])):null};
+  save();show();window.scrollTo(0,0);
+}
+function score(r){const g={3:[0,0],4:[0,0],5:[0,0]};let ok=0,bad=0,skip=0,earned=0,max=0;
+  for(const id of r.ids){const q=I(id,r),a=r.ans[id];g[q.p][1]++;max+=q.p;if(a==null)skip++;else if(a===q.a){ok++;earned+=q.p;g[q.p][0]++}else bad++}
+  return{ok,bad,skip,earned,g,max,pts:earned}}
+
+function hop(){const r=$("#rooh");if(!r)return;r.classList.remove("hop");r.getBoundingClientRect();r.classList.add("hop")}
+function hud(){const h=$("#hud"),inq=!!S&&!S.done;$(".sky").classList.toggle("inq",inq);if(!inq){h.hidden=true;h.innerHTML="";return}
+  const n=S.ids.filter(id=>S.ans[id]!=null).length,ol=S.mode==="olymp";h.hidden=false;
+  h.innerHTML=`<span class="hchip">${runName(S)}</span>${ol?`<span class="hchip" id="clk">Час: ${fmt(S.deadline-Date.now())}</span>`:""}<span class="hchip">Відповіді: ${n} з ${S.ids.length}</span><button class="hbtn" data-act="finish">Завершити</button>`;tickClock()}
+function tickClock(){const c=$("#clk");if(!c||!S||S.done)return;const rem=S.deadline-Date.now();c.textContent="Час: "+fmt(rem);c.classList.toggle("warn",rem<5*60000)}
+
+function show(){
+  if(S&&!S.done&&S.mode==="olymp"&&Date.now()>=S.deadline){finish(true);return}
+  if(!S)renderStart();else if(S.done)renderResults();else renderQuiz();hud();
+}
+
+function bestLine(key){const b=store.get(key);return b?`<p class="best">Найкраще: ${b.pts} з ${b.max} (${b.date})</p>`:""}
+function renderStart(){
+  const pend=store.get("run"),cnt=P.length;
+  const res=valid(pend)&&!pend.done?`<div class="resume"><span>Є незавершена спроба (${runName(pend)}): завдання ${pend.cur+1} з ${pend.ids.length}${pend.mode==="olymp"&&pend.deadline>Date.now()?`, залишилось ${Math.ceil((pend.deadline-Date.now())/60000)} хв`:""}.</span><button class="go sm" data-act="resume">Продовжити</button></div>`:"";
+  const rv=Object.entries(REAL);
+  const real=`<section class="mode real"><h2>Варіанти олімпіади</h2><div class="facts"><span class="tag">24 завдання</span><span class="tag">60 хвилин</span><span class="tag">бали в кінці</span></div><p>Чотири варіанти однакової будови: від легших завдань до складніших, як на олімпіаді.</p><div class="vlist">${rv.map(([k,v])=>`<div class="vrow"><div class="vinfo"><b>${v.title}</b><small>${v.date}</small>${bestLine("best-"+k)}</div><button class="go sm" data-act="real" data-v="${k}">Почати</button></div>`).join("")}</div></section>`;
+  app.innerHTML=`<div class="start">${res}
+  <div class="grade"><span class="glab">Порядок відповідей:</span><div class="seg" role="group" aria-label="Порядок відповідей">${[["0","як у варіанті"],["1","щоразу перемішувати"]].map(([v,l])=>`<button data-act="mix" data-f="${v}" aria-pressed="${(v==="1")===mix}">${l}</button>`).join("")}</div><span class="gnote">${mix?"Варіанти відповідей щоразу стоять в іншому порядку: букву не запам’ятаєш — треба знати правило.":"Завдання й відповіді стоять так, як у варіанті."}</span></div>
+  <div class="modes">${real}
+  <section class="mode"><h2>Випадкова олімпіада</h2><div class="facts"><span class="tag">24 завдання</span><span class="tag">60 хвилин</span><span class="tag">бали в кінці</span></div><p>Щоразу новий набір: кожне з 24 завдань береться з випадкового варіанта, тож теми ті самі, а питання інші.</p>${bestLine("best-mix")}<button class="go out" data-act="olymp">Почати</button></section>
+  <section class="mode"><h2>Тренування</h2><div class="facts"><span class="tag">усі ${cnt} завдань</span><span class="tag">без таймера</span><span class="tag">пояснення одразу</span></div><p>Завдання по черзі, від легших до складніших. Після кожної відповіді видно, чи вона правильна, і яке правило тут діє.</p><button class="go alt" data-act="train">Почати</button></section></div>
+  <aside class="rules"><h3>Як рахують бали</h3><ul><li>Завдання 1–8: по 3 бали.</li><li>Завдання 9–16: по 4 бали.</li><li>Завдання 17–24: по 5 балів.</li><li>За помилку бали не знімають.</li><li>Найбільше можна набрати 96.</li></ul><p>Відповідай на кожне завдання, навіть якщо не впевнений. Читай уважно: іноді питають, де правила <b>не</b> дотримано.</p></aside></div>`;
+}
+
+function renderQuiz(){
+  const id=S.ids[S.cur],q=I(id),a=S.ans[id],tr=S.mode==="train",lock=tr&&a!=null,last=S.cur===S.ids.length-1;
+  const lay=q.go?" gfx":q.o.every(s=>s.length<=6)?" row":"";
+  const opts=q.o.map((s,i)=>{let c="opt";if(lock){if(i===q.a)c+=" ok";else if(i===a)c+=" bad"}else if(i===a)c+=" sel";
+    return`<button class="${c}" data-act="pick" data-i="${i}"${lock?" disabled":""} aria-pressed="${i===a}" aria-label="Варіант ${L[i]}"><span class="bub">${L[i]}</span><span>${s}</span></button>`}).join("");
+  const why=lock?`<div class="why${a===q.a?"":" no"}"><b>${a===q.a?"Правильно!":"Не зовсім. Правильна відповідь — "+L[q.a]+"."}</b>${q.w}${q.k?`<div class="idea"><span class="il">Головна ідея — запам’ятай її</span>${q.k}</div>`:""}</div>`:tr&&q.k?`<div class="idea" id="hint" hidden><span class="il">Підказка</span>${q.k}</div>`:"";
+  const nextL=last?(tr?"Підсумок":"Завершити"):(tr&&a==null?"Пропустити →":"Далі →");
+  const sheet=[3,4,5].map(p=>{const rows=S.ids.map((x,i)=>[x,i]).filter(([x])=>byId[x].p===p).map(([x,i])=>{const qq=I(x),aa=S.ans[x];
+      let rc="srow";if(i===S.cur)rc+=" cur";if(aa!=null)rc+=tr?(aa===qq.a?" rok":" rbad"):" ans";
+      const b=L.map((l,j)=>{let c="";if(aa===j)c=tr?(j===qq.a?"ok":"bad"):"on";else if(tr&&aa!=null&&j===qq.a)c="ok";return`<i class="${c}">${l}</i>`}).join("");
+      return`<button class="${rc}" data-act="jump" data-i="${i}" aria-label="Завдання ${i+1}"><span class="sn">${i+1}</span><span class="bubs">${b}</span></button>`}).join("");
+    return rows?`<div class="slab">${ptsL(p)}</div>${rows}`:""}).join("");
+  app.innerHTML=`<div class="quiz"><article class="card" id="card">
+    <div class="qhead"><span class="qnum">Завдання ${S.cur+1} з ${S.ids.length}</span><span class="pts p${q.p}">${ptsL(q.p)}</span><span class="src">${srcL(q)}</span></div>
+    <p class="qtext">${q.t}</p>${q.f?`<div class="figbox">${F[q.f](q.fa)}</div>`:""}
+    <div class="opts${lay}">${opts}</div>${why}
+    <div class="nav"><button class="btn" data-act="prev"${S.cur?"":" disabled"}>← Назад</button>${!tr&&a!=null?`<button class="btn" data-act="clear">Стерти відповідь</button>`:""}${tr&&!lock&&q.k?`<button class="btn hint" data-act="hint" aria-controls="hint">Підказка</button>`:""}<span class="sp"></span><button class="btn ${last?"end":"pri"}" data-act="next">${nextL}</button></div>
+  </article><aside class="sheet"><h3>Бланк відповідей</h3><div class="sbody">${sheet}</div></aside></div>`;
+}
+
+function renderResults(){
+  const r=score(S),ol=S.mode==="olymp",n=S.ids.length,ratio=r.ok/n;
+  const msg=ratio>=.8?"Чудовий результат!":ratio>=.5?"Гарна робота! Розбери помилки — і буде ще краще.":"Нічого страшного: розбери завдання нижче й спробуй ще раз.";
+  const mins=Math.min(60,Math.max(1,Math.round(((S.fin||Date.now())-S.started)/60000)));
+  const big=ol?`<div class="num">${r.pts}<small> / ${r.max}</small></div><div class="lbl">балів</div><p class="calc">Помилки бали не забирають — рахуються тільки правильні відповіді.</p>`:`<div class="num">${r.ok}<small> / ${n}</small></div><div class="lbl">правильних відповідей</div>`;
+  const bars=[3,4,5].filter(p=>r.g[p][1]).map(p=>{const[c,t]=r.g[p];return`<div class="br"><span>${ptsL(p)}</span><span class="track"><span class="fill" style="width:${(100*c/t).toFixed(0)}%"></span></span><span class="v">${c} з ${t}</span></div>`}).join("");
+  const wrong=S.ids.filter(id=>S.ans[id]!==I(id).a).length;
+  const list=S.ids.map((id,i)=>{const q=I(id),a=S.ans[id],c=a==null?"skip":a===q.a?"ok":"bad";
+    return`<div class="ritem ${c}"><div class="rh"><span>Завдання ${i+1}</span><span class="pts p${q.p}">${ptsL(q.p)}</span><span class="src">${srcL(q)}</span></div><p>${q.t}</p>${q.f&&q.nw?`<div class="figbox sm">${F[q.f](q.fa)}</div>`:""}<p class="al">${a==null?"Без відповіді.":"Твоя відповідь: "+optL(q,a)+"."} Правильна: <b>${optL(q,q.a)}</b></p><p class="exp">${q.w}</p>${q.k?`<p class="exp idea2"><span class="il">Головна ідея:</span> ${q.k}</p>`:""}</div>`}).join("");
+  app.innerHTML=`<div class="res"><div class="big">${S.timeout?`<p class="msg">Час вийшов!</p>`:""}<p class="cnt" style="margin:0 0 6px">${runName(S)}</p>${big}<p class="cnt">Правильно: ${r.ok} · Помилок: ${r.bad} · Без відповіді: ${r.skip}${ol?` · Час: ${mins} хв`:""}</p></div>
+  <div><p class="msg">${msg}</p>${bars}<div class="acts">${S.variant?`<button class="btn pri" data-act="real" data-v="${S.variant}">Ще раз цей варіант</button><button class="btn" data-act="olymp">Випадкова олімпіада</button>`:`<button class="btn pri" data-act="olymp">Нова олімпіада</button>`}${wrong?`<button class="btn end" data-act="wrongs">Потренувати помилки (${wrong})</button>`:""}<button class="btn" data-act="home">На головну</button></div></div></div>
+  <div class="rhead"><h2>Розбір завдань</h2><label class="flt"><input type="checkbox" id="only"${wrong?"":" disabled"}> Лише помилки й пропущені</label></div><div class="rlist" id="rlist">${list}</div>`;
+}
+
+function finish(timeout){S.done=true;S.fin=Math.min(Date.now(),S.deadline||Date.now());if(timeout)S.timeout=true;
+  if(S.mode==="olymp"){const k=bestKey(S),r=score(S),b=store.get(k);if(!b||r.pts>b.pts)store.set(k,{pts:r.pts,max:r.max,date:new Date().toLocaleDateString("uk-UA")})}
+  save();show();window.scrollTo(0,0)}
+
+function ask(msg,yes,fn){const d=$("#dlg");$("#dmsg").textContent=msg;$("#dyes").textContent=yes;d.hidden=false;$("#dyes").focus();
+  $("#dyes").onclick=()=>{d.hidden=true;fn()};$("#dno").onclick=()=>{d.hidden=true}}
+
+function toCard(){const c=$("#card");if(c&&c.getBoundingClientRect().top<0)c.scrollIntoView({block:"start"})}
+
+function act(k,ds){
+  if(k==="mix"){mix=ds.f==="1";store.set("mix",mix);renderStart();return}
+  if(k==="hint"){const e=$("#hint");if(e){e.hidden=!e.hidden;if(!e.hidden)e.scrollIntoView({block:"nearest"})}return}
+  if(k==="olymp"||k==="train"||k==="real"){const pend=store.get("run"),go=()=>k==="real"?newRun("olymp",null,ds.v):newRun(k);
+    if(!S&&valid(pend)&&!pend.done)ask("Почати заново? Незавершена спроба зникне.","Так, почати",go);else go();return}
+  if(k==="resume"){const pend=store.get("run");if(valid(pend)){S=pend;show()}return}
+  if(k==="home"){S=null;show();window.scrollTo(0,0);return}
+  if(k==="wrongs"){newRun("train",S.ids.filter(id=>S.ans[id]!==I(id).a));return}
+  if(!S||S.done)return;
+  const id=S.ids[S.cur];
+  if(k==="pick"){if(S.mode==="train"&&S.ans[id]!=null)return;S.ans[id]=+ds.i;hop()}
+  else if(k==="clear"){delete S.ans[id]}
+  else if(k==="prev"){if(S.cur>0)S.cur--}
+  else if(k==="jump"){S.cur=+ds.i}
+  else if(k==="next"){if(S.cur<S.ids.length-1)S.cur++;else{act("finish");return}}
+  else if(k==="finish"){const un=S.ids.filter(x=>S.ans[x]==null).length;
+    ask(S.mode==="olymp"?(un?`Завершити олімпіаду? Без відповіді залишилось ${un} ${plz(un)} — за спробу бали не знімають.`:"Завершити олімпіаду й подивитися бали?"):"Завершити тренування й подивитися підсумок?","Так, завершити",()=>finish());return}
+  save();show();if(k!=="pick"&&k!=="clear")toCard();
+}
+
+document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(b&&!b.disabled)act(b.dataset.act,b.dataset)});
+document.addEventListener("change",e=>{if(e.target.id==="only")$("#rlist").classList.toggle("only",e.target.checked)});
+document.addEventListener("keydown",e=>{const d=$("#dlg");if(!d.hidden){if(e.key==="Escape")d.hidden=true;return}
+  if(!S||S.done||e.ctrlKey||e.metaKey||e.altKey)return;
+  const m={"1":0,"2":1,"3":2,"4":3,"5":4,"а":0,"б":1,"в":2,"г":3,"д":4,"a":0,"b":1,"c":2,"d":3,"e":4},k=e.key.toLowerCase();
+  if(k in m){act("pick",{i:m[k]});e.preventDefault()}else if(e.key==="ArrowRight"){act("next")}else if(e.key==="ArrowLeft"){act("prev")}});
+
+function start(data){
+  if(valid(data))S=data;
+  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>S)}catch(e){}
+  show();
+  setInterval(()=>{if(S&&!S.done&&S.mode==="olymp"){if(Date.now()>=S.deadline)finish(true);else tickClock()}},1000);
+}
+window.KGT={I,P,F,get S(){return S}};
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data);
+}
+</script>
+</body>
+</html>
